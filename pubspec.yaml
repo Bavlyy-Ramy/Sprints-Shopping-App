@@ -1,0 +1,30 @@
+# pubspec.yaml
+name: flutter_shopping_app
+description: A Flutter shopping app project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  generate: true  # Enables gen-l10n for localization
+  assets:
+    - assets/images/
+  fonts:
+    - family: Suwannaphum
+      fonts:
+        - asset: fonts/Suwannaphum-Regular.ttf
+          # Note: Download Suwannaphum-Regular.ttf from Google Fonts or similar and place in fonts/ folder

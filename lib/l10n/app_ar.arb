@@ -1,0 +1,17 @@
+{
+  "appTitle": "تطبيق تسوق فلاتر",
+  "signUp": "تسجيل",
+  "signIn": "تسجيل الدخول",
+  "fullName": "الاسم الكامل",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "accountCreated": "تم إنشاء الحساب بنجاح",
+  "accountSignedIn": "تم تسجيل الدخول بنجاح",
+  "close": "إغلاق",
+  "ourProducts": "منتجاتنا",
+  "hotOffers": "العروض الساخنة",
+  "itemAdded": "تم إضافة العنصر إلى السلة",
+  "featuredProducts": "المنتجات المميزة",
+  "shopOurCollection": "تسوق مجموعتنا"
+}

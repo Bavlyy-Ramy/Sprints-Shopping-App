@@ -1,0 +1,17 @@
+{
+  "appTitle": "Flutter Shopping App",
+  "signUp": "Sign Up",
+  "signIn": "Sign In",
+  "fullName": "Full Name",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm Password",
+  "accountCreated": "Account created successfully",
+  "accountSignedIn": "Signed in successfully",
+  "close": "Close",
+  "ourProducts": "Our Products",
+  "hotOffers": "Hot Offers",
+  "itemAdded": "Item added to the cart",
+  "featuredProducts": "Featured Products",
+  "shopOurCollection": "Shop Our Collection"
+}
