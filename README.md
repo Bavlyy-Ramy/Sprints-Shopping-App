@@ -25,3 +25,16 @@ The Flutter Shopping App, branded as "ShopCraft," is a modern e-commerce applica
    - Clone this repository to your local machine:
      ```bash
      git clone https://github.com/your-username/flutter-shopping-app.git
+
+
+### Screenshots
+- **Welcome Screen (English)**: ![Welcome Screen (English)](screenshots/welcome_en.png)
+- **Welcome Screen (Arabic)**: ![Welcome Screen (Arabic)](screenshots/welcome_ar.png)
+- **Sign-Up Screen (English)**: ![Sign-Up Screen (English)](screenshots/sign_up_en.png)
+- **Sign-Up Screen (Arabic)**: ![Sign-Up Screen (Arabic)](screenshots/sign_up_ar.png)
+- **Sign-In Screen (English)**: ![Sign-In Screen (English)](screenshots/sign_in_en.png)
+- **Sign-In Screen (Arabic)**: ![Sign-In Screen (Arabic)](screenshots/sign_in_ar.png)
+- **Home Screen (English)**: ![Home Screen (English)](screenshots/home_en.png)
+- **Home Screen (Arabic)**: ![Home Screen (Arabic)](screenshots/home_ar.png)
+- **Offers Screen (English)**: ![Offers Screen (English](screenshots/offers_en.png)
+- **Offers Screen (Arabic)**: ![Offers Screen (Arabic](screenshots/offers_ar.png)
